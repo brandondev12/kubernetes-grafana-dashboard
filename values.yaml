@@ -1,0 +1,18 @@
+dashboard:
+  datasource: 'prometheus'
+  title: 'Kubernetes Cluster Status'
+  labels:
+    grafana_dashboard: '1'
+    heritage: 'generated-from-code'
+
+kubectl:
+  image: brandondev12/kubectl
+  tag: 20190427-1451-7ddd0e5-v1.13.4
+
+grafanalib:
+  image: brandondev12/grafanalib
+  tag: git-20190309-1428-921f605
+
+fetchdashboard:
+  image: appropriate/curl
+  tag: latest
